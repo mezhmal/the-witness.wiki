@@ -1,6 +1,6 @@
 The game starts in a dark long tunnel. At the end of the tunnel you can see a door.
 
-![image](https://user-images.githubusercontent.com/6542555/232245457-8c591281-c691-4685-b716-04af33112279.png)
+![image](https://user-images.githubusercontent.com/6542555/232247241-51d51726-5dbc-4215-962d-318d1c6ae0b7.png)
 
 
 You need to solve the first (and very simple) puzzle to unlock this door.
