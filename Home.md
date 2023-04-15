@@ -1,1 +1,1 @@
-[About the game](/about)
+[About the game](about)
