@@ -1,7 +1,4 @@
-> Warning! Spoilers inside!
-
-
-# The Witness
+# About the game
 
 Is a single-player game writed by programmer and game designer [Jonathan Blow](http://number-none.com/blow/) between 2008 and 2016.
 
