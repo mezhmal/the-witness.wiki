@@ -1,1 +1,1 @@
-Welcome to the the-witness wiki!
+[About the game](../about)
