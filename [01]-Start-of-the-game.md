@@ -17,4 +17,4 @@ It's the first environment puzzle and later you'll see more of them. Try to repe
 
 A little bit later you'll see what has affected by this.
 
-Then solve next puzzle and climb the stairs [to the castle](02-The-Castle-(the-first-location)).
+Then solve next puzzle and climb the stairs [to the castle]([02]-The-Castle-(the-first-location)).
