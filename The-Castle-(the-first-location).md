@@ -45,4 +45,10 @@ For solve the last one align the sun with the top of large bright cylindrical la
 
 Now the opening area leads to the alternative final of the game. You can explore it. But you'll need to coming back for continue the game. Press Esc and do load from previous savepoint. Environment puzzle will be charged.
 
+If you just solve puzzle near the exit, it's fixable. Later you'll find the scheme.
+
+![image](https://user-images.githubusercontent.com/6542555/232324605-39e6d077-ffc3-4c96-b2fa-f6cd3ceb9378.png)
+
+It's key to make grid glow back again.
+
 Now you could solve the last puzzle near the exit and [go further](Beside-the-castle).
