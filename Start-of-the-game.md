@@ -1,3 +1,5 @@
+Warning! Spoilers inside!
+
 The game starts in a dark long tunnel. At the end of the tunnel you can see a door.
 
 ![image](https://user-images.githubusercontent.com/6542555/232247241-51d51726-5dbc-4215-962d-318d1c6ae0b7.png)
