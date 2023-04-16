@@ -51,4 +51,8 @@ If you just solve puzzle near the exit, it's fixable. Later you'll find the sche
 
 It's key to make grid glow back again.
 
-Now you could solve the last puzzle near the exit and [go further](Beside-the-castle).
+Now you could solve the last puzzle near the exit and [go further](03-Beside-the-castle).
+
+But first go back to puzzle with two end points and solve it in other way (the wire going to the window shall be glowed). It need for unlock a door outside the castle.
+
+![image](https://user-images.githubusercontent.com/6542555/232336523-93b2c78a-c470-4093-b8fe-8760707dbd98.png)
