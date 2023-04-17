@@ -26,4 +26,7 @@ Now get back and go to the right side of the wall.
 
 ![image](https://user-images.githubusercontent.com/6542555/232339126-6ffe5ee6-fe7e-4157-801c-2c4e8ee9130b.png)
 
+Pick up one more audiorecorder on the roof of the veranda.
+
+![image](https://user-images.githubusercontent.com/6542555/232598500-3c54cfc1-adb3-479c-a94c-efd66d5ee7b7.png)
 
