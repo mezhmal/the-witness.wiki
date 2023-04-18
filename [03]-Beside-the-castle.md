@@ -30,3 +30,7 @@ Pick up one more audiorecorder on the roof of the veranda.
 
 ![image](https://user-images.githubusercontent.com/6542555/232598500-3c54cfc1-adb3-479c-a94c-efd66d5ee7b7.png)
 
+Take a look down from the roof toward the West. Here is one more environment puzzle.
+
+![image](https://user-images.githubusercontent.com/6542555/232844611-bb54626b-7095-40a5-a828-71f9f9847be5.png)
+
