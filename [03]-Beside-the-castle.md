@@ -36,4 +36,4 @@ Here is one more environment puzzle.
 
 Now go back and then go around the castle counterclockwise.
 
-![image](https://user-images.githubusercontent.com/6542555/232870497-20729b85-666c-4acf-b4d2-510b4678201d.png)
+![image](https://user-images.githubusercontent.com/6542555/232870652-cb34c85e-b9c0-4fec-9d93-90ebc08b3e5c.png)
