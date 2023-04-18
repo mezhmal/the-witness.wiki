@@ -26,11 +26,11 @@ Now get back and go to the right side of the wall.
 
 ![image](https://user-images.githubusercontent.com/6542555/232339126-6ffe5ee6-fe7e-4157-801c-2c4e8ee9130b.png)
 
-Pick up one more audiorecorder on the roof of the veranda.
+Pick up one more audiorecorder on the roof of the veranda and then take a look down from the roof toward the West.
 
-![image](https://user-images.githubusercontent.com/6542555/232598500-3c54cfc1-adb3-479c-a94c-efd66d5ee7b7.png)
+![image](https://user-images.githubusercontent.com/6542555/232865215-f6de5fe5-8574-4a00-8f80-94ffc90ec476.png)
 
-Take a look down from the roof toward the West. Here is one more environment puzzle.
+Here is one more environment puzzle.
 
 ![image](https://user-images.githubusercontent.com/6542555/232844611-bb54626b-7095-40a5-a828-71f9f9847be5.png)
 
