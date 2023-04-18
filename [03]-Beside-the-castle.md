@@ -34,3 +34,6 @@ Here is one more environment puzzle.
 
 ![image](https://user-images.githubusercontent.com/6542555/232844611-bb54626b-7095-40a5-a828-71f9f9847be5.png)
 
+Now go back and then go around the castle counterclockwise.
+
+![image](https://user-images.githubusercontent.com/6542555/232870497-20729b85-666c-4acf-b4d2-510b4678201d.png)
